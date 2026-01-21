@@ -4,6 +4,7 @@
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
+
     <groupId>org.nika</groupId>
     <artifactId>NikaSalade</artifactId>
     <version>1.0-SNAPSHOT</version>
@@ -36,7 +37,7 @@
             <version>5.5.3</version>
         </dependency>
 
-        <!-- Allure TestNG -->
+        <!-- Allure TestNG (optional) -->
         <dependency>
             <groupId>io.qameta.allure</groupId>
             <artifactId>allure-testng</artifactId>
@@ -68,5 +69,4 @@
             </plugin>
         </plugins>
     </build>
-
 </project>
